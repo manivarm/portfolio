@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bandana Mani Varma – Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f9f9f9; color: #222; line-height: 1.6; }
+    header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #ddd; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header nav a { margin-left: 1rem; text-decoration: none; color: #333; font-size: 0.9rem; }
+    header nav a:hover { text-decoration: underline; }
+    section { max-width: 1000px; margin: 3rem auto; padding: 0 1rem; }
+    h1, h2 { margin-bottom: 0.5rem; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; margin-top: 2rem; }
+    p { margin-bottom: 1rem; color: #555; }
+    .skills, .projects, .experience, .education { display: grid; gap: 1rem; }
+    .card { background: #fff; padding: 1rem; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .tags span { display: inline-block; background: #eee; padding: 0.3rem 0.6rem; border-radius: 20px; margin: 0.2rem; font-size: 0.8rem; }
+    .btn { display: inline-block; background: #007bff; color: #fff; padding: 0.6rem 1rem; border-radius: 6px; text-decoration: none; font-size: 0.9rem; margin-right: 0.5rem; }
+    .btn:hover { background: #0056b3; }
+    footer { text-align: center; border-top: 1px solid #ddd; padding: 2rem 1rem; font-size: 0.9rem; color: #777; }
+    .contact-info { background:#fff; padding:1rem; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1); margin:2rem auto; max-width:1000px; }
+    .contact-info p { margin:0.3rem 0; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div><strong>Manivarma • Portfolio</strong></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Hi, I’m Bandana Mani Varma</h1>
+    <p>Software Engineer • Full-Stack & ML. I turn ideas into fast, accessible web apps and build data-driven features with clean, testable code.</p>
+    <a href="mailto:bandanamanivarma@gmail.com" class="btn">Contact</a>
+    <a href="#projects" class="btn">View Projects</a>
+    <a href="Bandana_Resume.pdf" class="btn">Resume</a>
+    <p style="margin-top:1rem; color:#555;">📍 India | <a href="https://github.com/manivarm">GitHub</a> | <a href="https://www.linkedin.com/in/bandana-mani-varma-5b302a238/">LinkedIn</a></p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="card">
+      <p>I’m a 2025 B.Tech graduate who enjoys building full-stack apps with React, Node.js, and MongoDB, and exploring ML for real-world impact. I care about code quality, performance, and developer experience.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><strong>Programming:</strong><div class="tags"><span>Java</span><span>Python</span><span>C++</span><span>JavaScript</span><span>TypeScript</span></div></div>
+      <div class="card"><strong>Frontend:</strong><div class="tags"><span>React</span><span>Next.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind</span></div></div>
+      <div class="card"><strong>Backend:</strong><div class="tags"><span>Node.js</span><span>Express</span><span>REST APIs</span></div></div>
+      <div class="card"><strong>Databases:</strong><div class="tags"><span>MySQL</span><span>MongoDB</span></div></div>
+      <div class="card"><strong>Tools:</strong><div class="tags"><span>Git</span><span>Docker</span><span>Postman</span><span>Bash</span><span>Linux</span></div></div>
+      <div class="card"><strong>Soft Skills:</strong><div class="tags"><span>Problem Solving</span><span>Agile</span><span>Technical Writing</span></div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>OCR Document Scanning & Matching</h3>
+        <p>Built an OCR pipeline with OpenCV + Tesseract to extract fields, then matched against DB records for automated verification.</p>
+        <div class="tags"><span>Python</span><span>OpenCV</span><span>Tesseract</span><span>MongoDB</span></div>
+      </div>
+      <div class="card">
+        <h3>Netflix-Style Streaming UI</h3>
+        <p>Responsive React app with TMDB integration, Redux Toolkit state, and protected routes for auth.</p>
+        <div class="tags"><span>React</span><span>Redux</span><span>TMDB API</span></div>
+      </div>
+      <div class="card">
+        <h3>Predictive Analytics Starter</h3>
+        <p>Trained baseline models (XGBoost/RandomForest) with feature pipelines and model tracking.</p>
+        <div class="tags"><span>Python</span><span>scikit-learn</span><span>XGBoost</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="card">
+        <h3>SDE Intern / Trainee (2025 batch)</h3>
+        <p><em>Oct 2025 — Present</em></p>
+        <ul>
+          <li>Building full-stack features using React, Node.js, and MongoDB.</li>
+          <li>Improving API performance with indexing and query optimization.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education">
+      <div class="card">
+        <h3>B.Tech — 2025</h3>
+        <p>SRM University AP, 2019 — 2025 — CGPA: 7.62</p>
+      </div>
+      <div class="card">
+        <h3>Sri Chaithanya</h3>
+        <p>GPA: 9.18, 9.7</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p><strong>Name:</strong> MANIVARMA BANDANA</p>
+      <p><strong>Email:</strong> <a href="mailto:bandanamanivarma@gmail.com">bandanamanivarma@gmail.com</a></p>
+      <p><strong>Phone:</strong> 9491616969</p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/manivarm" target="_blank">https://github.com/manivarm</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/bandana-mani-varma-5b302a238/" target="_blank">https://www.linkedin.com/in/bandana-mani-varma-5b302a238/</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © <script>document.write(new Date().getFullYear());</script> Bandana Mani Varma. Built with HTML & CSS.
+  </footer>
+</body>
+</html>
